@@ -1,0 +1,6 @@
+langchain-openai == 1.1.7
+pandas == 2.3.3
+requests == 2.32.5
+playwright == 1.57.0
+langchain == 1.2.3
+prompt-templates == 0.0.16
